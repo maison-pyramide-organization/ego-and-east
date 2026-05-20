@@ -13,7 +13,6 @@
       "@im/*": ["./src/assets/images/*"],
       "@ic/*": ["./src/assets/icons/*"],
       "@s/*": ["./src/styles/*"]
-
     },
 
     /* Bundler mode */
