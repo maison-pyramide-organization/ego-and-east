@@ -14,6 +14,7 @@ export default defineConfig({
       "@": "/src",
       "@c": "/src/components",
       "@a": "/src/assets",
+      "@ic": "/src/assets/icons",
       "@s": "/src/assets/styles",
     },
   },
