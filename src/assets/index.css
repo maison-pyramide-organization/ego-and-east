@@ -47,7 +47,6 @@ html {
 body {
   height: 100vh;
   height: 100dvh;
-  background-color: var(--bg);
   font-family: "gt", serif;
 }
 #root {

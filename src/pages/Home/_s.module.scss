@@ -7,7 +7,7 @@
   height: 100dvh;
   top: 0;
   left: 0;
-  background: var(--bg);
+  background: #e9e7df;
   pointer-events: none;
   display: none;
 }
@@ -21,12 +21,14 @@
 }
 
 .p {
+  background-color: #e9e7df;
   width: 100%;
   min-height: 100vh;
   min-height: 100dvh;
   padding-inline: 35rem;
   padding-top: 30rem;
   position: relative;
+  font-family: "gt", serif;
 
   @media (max-width: 700px) {
     padding-inline: 12rem;
@@ -133,4 +135,8 @@
     transition-delay: 100ms;
     transform: translate3d(0, 0, 0);
   }
+}
+
+:global(.y_) {
+  overflow: hidden;
 }

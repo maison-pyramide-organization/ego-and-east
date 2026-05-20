@@ -13,9 +13,11 @@ import { ReactComponent as Ilogo } from "@a/b-logo.svg";
 import Footer from "./c/footer";
 import TS02 from "@/components/ts02";
 
-const Talent = () => {
+const Talent = (props: any) => {
   const [talent, setTalent] = useState<any>(null);
-  const { slug } = useParams();
+  const params = useParams();
+  const { staticSlug } = props;
+  const slug = staticSlug || params.slug;
 
   useEffect(() => {
     if (!slug) return;
