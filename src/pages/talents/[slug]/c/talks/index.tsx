@@ -1,7 +1,7 @@
 import s from "../../_s.module.scss";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
-import { ReactComponent as Iarrow } from "@/assets/Icons/arr.svg";
+import { ReactComponent as Iarrow } from "@ic/arr.svg";
 
 interface Iprops {
   talks: any[];
