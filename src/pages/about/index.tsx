@@ -6,45 +6,55 @@ export default function About() {
     <>
       <div className={s.p}>
         <main className={s.m}>
-          <h1 className="m-o">REEM & NATALYA KANJ, FOUNDERS OF EGO & EAST</h1>
-          <figure>
-            <img src={aboutI} alt="" />
-          </figure>
-          <aside>
-            <h1 className="d-o">REEM & NATALYA KANJ, FOUNDERS OF EGO & EAST</h1>
-            <div>
-              <p>
-                Their innovative approach to talent management, influenced by
-                their extensive experience in London and the MENA region, has
-                solidified Ego & East as a leader in Middle East and GCC talent
-                management, particularly within the KSA.
-                <br />
-                <br />
-                Ego & East connects top luxury, beauty, and fashion brands with
-                the most compelling talent across the MENA region, including
-                influencers, celebrities, actors, musicians, and creatives. As a
-                celebrity and brand ambassador management agency, they
-                specialize in elevating brands through influencer marketing and
-                strategic talent partnerships.
-              </p>
-              <p >
-                Their distinctively mindful – yet tenacious – approach to brand
-                elevation has earned them features in leading publications such
-                as Vogue Business, Emirates Woman, Vogue Arabia, Grazia, and
-                Cosmopolitan. Additionally, they have been recognized for their
-                expertise in fashion week services and invited to guest lecture
-                at Istituto Marangoni, one of the world's most prestigious
-                fashion schools.
-                <br />
-                <br />
-                Recently, Ego & East embarked on an exciting new venture,
-                merging with the leading agency Maison Pyramide. This
-                partnership is set to become ‘one of the most forward-thinking
-                mergers in the talent management and influencer marketing
-                industry’.
-              </p>
-            </div>
-          </aside>
+          <div>
+            <figure>
+              <img src={aboutI} alt="" />
+            </figure>
+            <h1>REEM & NATALYA KANJ, FOUNDERS OF EGO & EAST.</h1>
+          </div>
+          <div>
+            <p>
+              Ego & East is a leader in Talent Management and Brand
+              Partnerships. Founded in 2016, it cemented its presence in the
+              Middle East as the most sought after representation for creators,
+              celebrities, actors, musicians and influencers across luxury
+              Fashion, Beauty, Lifestyle and Entertainment sectors.
+              <br />
+              <br />
+              In 2022,Ego & East marked a significant milestone through its bold
+              merger with Maison Pyramide Group, strengthening its international
+              network and expanding its commercial reach.
+              <br />
+              <br />
+              With presence across the region from Dubai, Riyadh and Cairo,
+              today the agency specialises in capabilities spanning:
+              <br />
+              <br />
+              Talent Management, Celebrity & Creator Bookings, Talent &
+              influencer Casting, Brand Partnerships, Talent Brand Strategy,
+              Digital Presence Strategy, Influencer Marketing
+            </p>
+            <p>
+              With over 15 years of experience in the fashion, beauty and
+              entertainment industries, sisters Reem and Natalya Kanj founded
+              Ego & East in 2016 with a shared vision to bring a more
+              considered, commercially driven approach to talent representation
+              in the Middle East.
+              <br />
+              Their combined experience across London and the MENA region has
+              shaped the agency's method to business, pairing an extensive
+              international network with a personal understanding of the talent
+              and brands they work with.
+              <br />
+              Known for their mindful yet tenacious approach, the founders have
+              been featured in leading publications including Vogue Business,
+              Listed as Forbes ‘Top 10 Talent Managers’ and noted as one of
+              Billboard’s ‘40 under 40’. They have also been invited to share
+              their industry expertise at leading fashion and design
+              institutions such as Istituto Marangoni and University of the
+              Arts. London.
+            </p>
+          </div>
         </main>
       </div>
     </>
