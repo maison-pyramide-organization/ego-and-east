@@ -1,0 +1,92 @@
+// Accordion.scss
+.acc {
+  padding-block: 32rem;
+  position: relative;
+}
+.acc_h {
+  text-transform: uppercase;
+  @media (width < 770px) {
+    padding-left: 50rem;
+    font-size: 12rem;
+    gap: 24rem;
+  }
+}
+
+button {
+  margin-left: auto;
+  width: 570rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 90rem;
+  @media (width < 770px) {
+    font-size: 10rem;
+  }
+}
+button h3 {
+  font-size: 40rem;
+  line-height: 44rem;
+  text-align: left;
+  font-weight: normal;
+  white-space: pre-line;
+}
+button span {
+  width: 41rem;
+  font-size: 30rem;
+  font-family: "h";
+  font-weight: 300;
+  @media (width < 770px) {
+    font-size: 10rem;
+  }
+}
+
+.acc_b_ {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.2s ease-out;
+}
+
+.acc_b {
+  padding-block: 40rem;
+  //   padding-left: 160rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  @media (width < 770px) {
+    padding-left: 50rem;
+    padding-block: 24rem 40rem;
+    flex-direction: column;
+    gap: 16rem;
+  }
+}
+.acc_b div {
+  margin-left: auto;
+  width: 570rem;
+  //   width: calc(570rem - 90rem);
+}
+.acc_b p {
+  width: 331rem;
+  margin-left: calc(90rem + 41rem);
+  font-size: 15rem;
+  line-height: 1;
+  font-weight: 450;
+
+  @media (width < 770px) {
+    font-size: 12rem;
+  }
+}
+
+.acc_b figure {
+  opacity: 0;
+  width: 400rem;
+  position: absolute;
+  top: 32rem;
+  &.active {
+    opacity: 1;
+    transition: opacity 0.3s ease-in;
+  }
+
+  @media (width < 770px) {
+    width: 100%;
+  }
+}

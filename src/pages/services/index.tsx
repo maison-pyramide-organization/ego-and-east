@@ -1,28 +1,30 @@
 import s from "./_s.module.scss";
+import { useState } from "react";
 import services from "@/data/services";
+import Service from "./c/service";
 
 export default function Services() {
+  const [openId, setOpenId] = useState<string | null>(null);
+
   return (
     <div className={s.p}>
       <section className={s.s}>
-        <div className={s.t}>
-          <div className={s.l}>
-            <h2>
-              OUR
-              <span>SERVICES</span>
-            </h2>
-          </div>
-          <div className={s.r}>
-            <ul>
-              {services.map((service) => (
-                <li key={service.id}>
-                  <span>{service.id}</span>
-                  <div>{service.name}</div>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
+        <h2>
+          OUR
+          <span>SERVICES</span>
+        </h2>
+        <ul>
+          {services.map((s) => (
+            <li key={s.id}>
+              <Service
+                service={s}
+                open={openId === s.id}
+                toggle={() => setOpenId(openId === s.id ? null : s.id)}
+              />
+            </li>
+          ))}
+        </ul>
+
         <p>
           WE COLLABORATE WITH BUSINESSES & BRANDS ON WORLD CLASS CREATIVE
           DIRECTION, STRATEGY & DESIGN.

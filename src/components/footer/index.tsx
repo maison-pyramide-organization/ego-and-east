@@ -1,7 +1,7 @@
 import s from "./_s.module.scss";
 import { useLocation } from "react-router-dom";
 import { ReactComponent as LogoI } from "@a/b-logo.svg";
-import mpcoLogo from "@a/Images/mp-co-logo.png";
+import { ReactComponent as MpgLogoI } from "@a/icons/mpg-logo-b.svg";
 
 export default function Footer() {
   const { pathname } = useLocation();
@@ -69,7 +69,10 @@ export default function Footer() {
       </div>
       <div className={s.f_b}>
         <p>©2026 ALL RIGHTS RESERVED</p>
-        <img src={mpcoLogo} alt="Maison Pyramide Company Logo" />
+        {/* <img src={mpcoLogo} alt="Maison Pyramide Company Logo" /> */}
+        <a href="https://www.maisonpyramidegroup.com/" target="_blank">
+          <MpgLogoI />
+        </a>
       </div>
     </footer>
   );
