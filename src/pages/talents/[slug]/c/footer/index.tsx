@@ -1,6 +1,6 @@
 import s from "./_s.module.scss";
 import { ReactComponent as LogoI } from "@a/b-logo.svg";
-import mpcoLogo from "@a/Images/mpco-logo-white.png";
+import mpcoLogo from "@a/images/mpco-logo-white.png";
 
 export default function Footer() {
   return (
@@ -49,10 +49,7 @@ export default function Footer() {
         </div>
       </div>
       <div className={`${s.f_b_m} m-o`}>
-        <img
-          src={mpcoLogo}
-          alt="Maison Pyramide Company Logo"
-        />
+        <img src={mpcoLogo} alt="Maison Pyramide Company Logo" />
         <p>©2026 ALL RIGHTS RESERVED</p>
       </div>
     </footer>

@@ -1,5 +1,5 @@
 import s from "./_s.module.scss";
-import aboutI from "@a/Images/about.png";
+import aboutI from "@a/images/about.png";
 
 export default function About() {
   return (

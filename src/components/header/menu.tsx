@@ -1,6 +1,6 @@
 import s from "./_s.module.scss";
 import { ReactComponent as LogoI } from "@a/b-logo.svg";
-import mpcoLogo from "@a/Images/mp-co-logo.png";
+import mpcoLogo from "@a/images/mp-co-logo.png";
 import { Link } from "react-router-dom";
 
 export default function Menu(props:any) {
