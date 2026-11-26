@@ -1,4 +1,5 @@
-import srvcI from "@a/images/srvc.png";
+// import srvcI from "@a/images/srvc.png";
+import srvc1I from "@a/images/srvc1.png";
 import srvc2I from "@a/images/srvc2.png";
 import srvc3I from "@a/images/srvc3.png";
 import srvc4I from "@a/images/srvc4.png";
@@ -11,7 +12,7 @@ const services = [
     id: "01",
     name: "TALENT\nMANAGEMENT",
     body: `Providing dedicated representation and career management for a select roster of talent. From commercial negotiations to long-term career planning, we manage opportunities, protect interests and build lasting value.`,
-    image: srvcI,
+    image: srvc1I,
   },
   {
     id: "02",
