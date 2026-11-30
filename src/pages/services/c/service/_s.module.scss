@@ -48,6 +48,7 @@
   white-space: pre-line;
   letter-spacing: 2%;
   @media (width < 770px) {
+    padding-top: 2rem;
     font-size: 16rem;
     line-height: 1;
     white-space: unset;
