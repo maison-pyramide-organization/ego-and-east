@@ -17,6 +17,9 @@
     gap: 50rem;
   }
 }
+.campaign {
+  width: 100%;
+}
 .campaign figure {
   aspect-ratio: 4/5;
   background-color: #ededed;
@@ -30,7 +33,6 @@
   @media (width < 770px) {
     margin-top: 16rem;
     font-size: 15rem;
-    line-height: 14rem;
   }
 }
 .campaign span {

@@ -11,7 +11,14 @@ export default function Accordion(props) {
     const el = contentRef.current;
     if (!el) return;
 
-    setHeight(open ? 250 : 0);
+    const mq = window.matchMedia("(width < 770px)");
+    const isMobile = mq.matches;
+
+    if (isMobile) {
+      setHeight(open ? 300 : 0);
+    } else {
+      setHeight(open ? 250 : 0);
+    }
     // const measure = () => setHeight(open ? el.offsetHeight : 0);
     // measure();
 

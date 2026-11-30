@@ -14,7 +14,7 @@ export default function About() {
           </div>
           <div>
             <p>
-              Ego & East is a leader in Talent Management and Brand
+              <b>Ego & East</b> is a leader in Talent Management and Brand
               Partnerships. Founded in 2016, it cemented its presence in the
               Middle East as the most sought after representation for creators,
               celebrities, actors, musicians and influencers across luxury

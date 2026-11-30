@@ -32,6 +32,9 @@
 
 .s ul {
   margin-top: 80rem;
+  @media (width < 770px) {
+    margin-top: 40rem;
+  }
 }
 .s li {
   border-top: 1px solid black;

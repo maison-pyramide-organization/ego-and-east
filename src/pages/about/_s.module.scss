@@ -11,14 +11,25 @@
   display: flex;
   gap: 20rem;
   justify-content: center;
+
+  @media (width < 770px) {
+    flex-direction: column-reverse;
+  }
 }
 .m > div:nth-child(2) {
   margin-top: 40rem;
+  @media (width < 770px) {
+    margin-top: 20rem;
+    flex-direction: column;
+  }
 }
 .m figure {
   width: 420rem;
   aspect-ratio: 4/3;
   background-color: #ededed;
+  @media (width < 770px) {
+    width: unset;
+  }
 }
 
 .m h1 {
@@ -34,6 +45,7 @@
     font-size: 30rem;
     line-height: 30rem;
     margin-top: 0;
+    width: unset;
   }
 }
 
@@ -44,10 +56,14 @@
   font-weight: 400;
   opacity: 70%;
   @media (width < 770px) {
+    width: unset;
     line-height: 20rem;
   }
 }
 .m p:first-child {
   width: 420rem;
   padding-right: 35rem;
+  @media (width < 770px) {
+    width: unset;
+  }
 }
