@@ -1,7 +1,7 @@
 :global {
   .ra {
     text-align: right;
-    order:2
+    order: 2;
   }
   .tl {
     display: block;
@@ -74,6 +74,7 @@
   font-size: 18rem;
   font-weight: bold;
   letter-spacing: 2%;
+  text-transform: uppercase;
   @media (width < 770px) {
     margin-top: 10rem;
     font-size: 14rem;
