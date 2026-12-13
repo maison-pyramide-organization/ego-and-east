@@ -1,5 +1,5 @@
-import { useGSAP } from "@gsap/react";
 import s from "./_s.module.scss";
+import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 
@@ -91,9 +91,9 @@ export default function Hero() {
             innovative approach to talent management,
           </p>
           <h1>
-            We connect top global luxury, beauty and fashion brands with the
-            most compelling celebrities, actors, musicians, creatives and
-            influencers in the Middle East – and beyond.
+            WE CONNECT TOP GLOBAL LUXURY, BEAUTY AND FASHION BRANDS WITH THE
+            MOST COMPELLING CELEBRITIES, ACTORS, MUSICIANS, CREATIVES AND
+            INFLUENCERS IN THE MIDDLE EAST – AND BEYOND.
           </h1>
         </div>
       </section>

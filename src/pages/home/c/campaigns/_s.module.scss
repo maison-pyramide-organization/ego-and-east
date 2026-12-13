@@ -43,26 +43,33 @@
 }
 
 .campaign:nth-child(1),
-.campaign:nth-child(2) {
+.campaign:nth-child(2),
+.campaign:nth-child(5),
+.campaign:nth-child(6),
+.campaign:nth-child(7),
+.campaign:nth-child(8),
+.campaign:nth-child(11),
+.campaign:nth-child(12) {
   grid-column: span 3;
 }
 .campaign:nth-child(3),
 .campaign:nth-child(4) {
   grid-column: span 6;
 }
-.campaign:nth-child(5) {
-  grid-column: 10 / span 3;
-}
-.campaign:nth-child(6) {
-  grid-column: 4 / span 3;
-}
-.campaign:nth-child(7) {
-  grid-column: span 6;
-}
-.campaign:nth-child(8) {
-  grid-column: span 6;
-}
+
+// .campaign:nth-child(5) {
+//   grid-column: 10 / span 3;
+// }
+// .campaign:nth-child(6) {
+//   grid-column: 4 / span 3;
+// }
+// .campaign:nth-child(7) {
+//   grid-column: span 6;
+// }
+// .campaign:nth-child(8) {
+//   grid-column: span 6;
+// }
 .campaign:nth-child(9),
 .campaign:nth-child(10) {
-  grid-column: span 3;
+  grid-column: span 6;
 }

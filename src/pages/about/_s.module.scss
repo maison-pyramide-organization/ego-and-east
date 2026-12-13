@@ -9,7 +9,7 @@
 }
 .m > div {
   display: flex;
-  gap: 20rem;
+  gap: 32rem;
   justify-content: center;
 
   @media (width < 770px) {
@@ -18,28 +18,21 @@
 }
 .m > div:nth-child(2) {
   margin-top: 40rem;
+  gap: 70rem;
   @media (width < 770px) {
     margin-top: 20rem;
     flex-direction: column;
   }
 }
-.m figure {
-  width: 420rem;
-  aspect-ratio: 4/3;
-  background-color: #ededed;
-  @media (width < 770px) {
-    width: unset;
-  }
-}
-
 .m h1 {
   align-self: flex-end;
-  width: 385rem;
-  font-size: 54rem;
-  line-height: 49rem;
+  width: 460rem;
+  font-size: 90rem;
+  line-height: 1;
   font-style: italic;
   letter-spacing: 2%;
   font-family: "dm";
+  text-align: right;
   font-weight: normal;
   @media (width < 770px) {
     font-size: 30rem;
@@ -49,8 +42,17 @@
   }
 }
 
+.m figure {
+  width: 420rem;
+  aspect-ratio: 7/4;
+  background-color: #ededed;
+  @media (width < 770px) {
+    width: unset;
+  }
+}
+
 .m p {
-  width: 385rem;
+  width: 445rem;
   font-size: 15rem;
   line-height: 17rem;
   font-weight: 400;
@@ -60,10 +62,11 @@
     line-height: 20rem;
   }
 }
-.m p:first-child {
-  width: 420rem;
-  padding-right: 35rem;
-  @media (width < 770px) {
-    width: unset;
-  }
+.m ul {
+  padding-left: 16rem;
+}
+.m ul li {
+  font-size: 15rem;
+  line-height: 17rem;
+  list-style: disc;
 }

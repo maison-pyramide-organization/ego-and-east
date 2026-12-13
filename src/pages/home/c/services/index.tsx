@@ -23,8 +23,8 @@ export default function Services() {
         </div>
       </div> */}
       <p>
-        WE COLLABORATE WITH BUSINESSES & BRANDS ON WORLD CLASS CREATIVE
-        DIRECTION, STRATEGY & DESIGN.
+        WE CONNECT LEADING GLOBAL BRANDS WITH INFLUENTIAL VOICES THROUGH
+        WORLD-CLASS CAMPAIGNS AND STRATEGIC PARTNERSHIPS.
       </p>
       <a href="mailto:hello@egoandeast.co" target="_blank">
         GET IN TOUCH

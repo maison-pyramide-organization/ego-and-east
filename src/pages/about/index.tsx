@@ -1,5 +1,5 @@
 import s from "./_s.module.scss";
-import aboutI from "@a/images/about.png";
+import aboutI from "@a/images/ab.png";
 
 export default function About() {
   return (
@@ -7,10 +7,10 @@ export default function About() {
       <div className={s.p}>
         <main className={s.m}>
           <div>
+            <h1>THE BUSINESS OF TALENT</h1>
             <figure>
               <img src={aboutI} alt="" />
             </figure>
-            <h1>REEM & NATALYA KANJ, FOUNDERS OF EGO & EAST.</h1>
           </div>
           <div>
             <p>
@@ -21,30 +21,46 @@ export default function About() {
               Fashion, Beauty, Lifestyle and Entertainment sectors.
               <br />
               <br />
-              In 2022,Ego & East marked a significant milestone through its bold
-              merger with Maison Pyramide Group, strengthening its international
-              network and expanding its commercial reach.
+              In 2022, Ego & East marked a significant milestone through its
+              bold merger with Maison Pyramide Group, strengthening its
+              international network and expanding its commercial reach.
               <br />
               <br />
               With presence across the region from Dubai, Riyadh and Cairo,
               today the agency specialises in capabilities spanning:
               <br />
               <br />
-              Talent Management, Celebrity & Creator Bookings, Talent &
-              influencer Casting, Brand Partnerships, Talent Brand Strategy,
-              Digital Presence Strategy, Influencer Marketing
+              <ul>
+                <li>Talent Management</li>
+                <li>Celebrity & Creator Bookings</li>
+                <li>Talent & influencer Casting</li>
+                <li>Brand Partnerships</li>
+                <li>Talent Brand Strategy</li>
+                <li>Digital Presence Strategy</li>
+                <li>Influencer Marketing</li>
+              </ul>
             </p>
+
             <p>
+              <b>
+                REEM & NATALYA KANJ,
+                <br />
+                FOUNDERS OF EGO & EAST.
+              </b>
+              <br />
+              <br />
               With over 15 years of experience in the fashion, beauty and
               entertainment industries, sisters Reem and Natalya Kanj founded
               Ego & East in 2016 with a shared vision to bring a more
               considered, commercially driven approach to talent representation
               in the Middle East.
               <br />
+              <br />
               Their combined experience across London and the MENA region has
               shaped the agency's method to business, pairing an extensive
               international network with a personal understanding of the talent
               and brands they work with.
+              <br />
               <br />
               Known for their mindful yet tenacious approach, the founders have
               been featured in leading publications including Vogue Business,
