@@ -2,7 +2,7 @@
   padding-top: 150rem;
   padding-inline: var(--p-i);
   @media (width < 770px) {
-    padding-top: 100rem;
+    padding-top: 80rem;
   }
 }
 .m {
@@ -13,7 +13,7 @@
   justify-content: center;
 
   @media (width < 770px) {
-    flex-direction: column-reverse;
+    flex-direction: column;
   }
 }
 .m > div:nth-child(2) {
@@ -36,9 +36,10 @@
   font-weight: normal;
   @media (width < 770px) {
     font-size: 30rem;
-    line-height: 30rem;
     margin-top: 0;
-    width: unset;
+    width: 160rem;
+    text-align: unset;
+    align-self: unset;
   }
 }
 

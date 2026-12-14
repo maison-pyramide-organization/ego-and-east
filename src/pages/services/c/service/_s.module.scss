@@ -30,8 +30,8 @@
 }
 
 .acc button span {
-  width: 41rem;
-  font-size: 30rem;
+  width: 32rem;
+  font-size: 25rem;
   font-family: "h";
   font-weight: 300;
   @media (width < 770px) {
@@ -41,7 +41,7 @@
 }
 
 .acc button h3 {
-  font-size: 40rem;
+  font-size: 35rem;
   line-height: 44rem;
   text-align: left;
   font-weight: normal;
@@ -98,6 +98,7 @@
 }
 
 .acc_b figure {
+  aspect-ratio: 6/6.5;
   opacity: 0;
   width: 400rem;
   position: absolute;

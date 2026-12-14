@@ -61,7 +61,7 @@
 }
   */
 .s > p {
-  width: 950rem;
+  width: 1055rem;
   margin-top: 150rem;
   margin-inline: auto;
   font-size: 60rem;
@@ -70,6 +70,7 @@
   font-family: "dm";
   font-style: italic;
   text-align: center;
+  text-transform: uppercase;
 
   @media (width < 770px) {
     margin-top: 80rem;

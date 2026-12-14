@@ -23,8 +23,6 @@ export default function Hero() {
         pinSpacing: false,
       },
     });
-    // tl.to("#vid", { scale: 0.5, ease: "none", duration: 2 });
-    // tl.to("#vid", { scale: 0.6, ease: "none", duration: 2 });
     tl.to("#vid", {
       y: "-40rem",
       width: isPortrait ? "250rem" : "800rem",
@@ -64,12 +62,6 @@ export default function Hero() {
   return (
     <>
       <section id="he-s" className={s.s}>
-        {/* <div className={s.x}>
-          <span></span>
-          <span></span>
-          <span></span>
-        </div> */}
-
         <div id="hero" className={s.hero}>
           <figure id="vid">
             {/* <video src="/vids/he-d.mp4" autoPlay playsInline loop muted /> */}
@@ -82,14 +74,7 @@ export default function Hero() {
               src={isPortrait ? "/vids/he-m.mp4" : "/vids/he-d.mp4"}
             ></video>
           </figure>
-          <p className="d-o">
-            Co-founders Reem and Natalya Kanj have propelled Ego & East into one
-            of the most prominent
-          </p>
-          <p className="d-o">
-            The Lebanese sisters and business partners have crafted an
-            innovative approach to talent management,
-          </p>
+
           <h1>
             WE CONNECT TOP GLOBAL LUXURY, BEAUTY AND FASHION BRANDS WITH THE
             MOST COMPELLING CELEBRITIES, ACTORS, MUSICIANS, CREATIVES AND

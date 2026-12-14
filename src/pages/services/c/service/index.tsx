@@ -15,16 +15,10 @@ export default function Accordion(props) {
     const isMobile = mq.matches;
 
     if (isMobile) {
-      setHeight(open ? 300 : 0);
+      setHeight(open ? 350 : 0);
     } else {
-      setHeight(open ? 250 : 0);
+      setHeight(open ? 350 : 0);
     }
-    // const measure = () => setHeight(open ? el.offsetHeight : 0);
-    // measure();
-
-    // const ro = new ResizeObserver(measure)
-    // ro.observe(el);
-    // return () => ro.disconnect();
   }, [open]);
 
   return (

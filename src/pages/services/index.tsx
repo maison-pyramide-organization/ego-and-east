@@ -13,6 +13,7 @@ export default function Services() {
           OUR
           <span>SERVICES</span>
         </h2>
+
         <ul>
           {services.map((s) => (
             <li key={s.id}>
@@ -26,8 +27,8 @@ export default function Services() {
         </ul>
 
         <p>
-          WE COLLABORATE WITH BUSINESSES & BRANDS ON WORLD CLASS CREATIVE
-          DIRECTION, STRATEGY & DESIGN.
+          We connect leading global brands with influential voices through
+          world-class campaigns and strategic partnerships.
         </p>
         <a href="mailto:hello@egoandeast.co" target="_blank">
           GET IN TOUCH
