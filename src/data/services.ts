@@ -16,19 +16,19 @@ const services = [
   },
   {
     id: "02",
-    name: "CELEBRITY & CREATOR BOOKINGS",
+    name: "CELEBRITY &\nCREATOR BOOKINGS",
     body: `Connecting brands with leading regional and international celebrities, creators and public figures for campaigns, events, appearances and endorsements. We oversee the booking process from talent sourcing and negotiations through to execution.`,
     image: srvc2I,
   },
   {
     id: "03",
-    name: "TALENT & INFLUENCER CASTING",
+    name: "TALENT &\nINFLUENCER\nCASTING",
     body: `Identifying and securing the right talent for every brief. Drawing on our extensive network and industry knowledge, we curate talent selections that align with each brand's objectives, audience and creative direction.`,
     image: srvc3I,
   },
   {
     id: "04",
-    name: "BRAND PARTNERSHIPS",
+    name: "BRAND\nPARTNERSHIPS",
     body: `Developing strategic commercial partnerships between brands and talent. From long-term ambassadorships to exclusive collaborations, we structure opportunities that deliver mutual value and support wider business objectives.`,
     image: srvc4I,
   },
