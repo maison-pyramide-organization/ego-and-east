@@ -3,7 +3,7 @@
   padding-inline: var(--p-i);
   // border: 1px solid crimson;
   @media (width < 770px) {
-    padding-top: 60rem;
+    padding-top: 80rem;
   }
 }
 .s ul {
@@ -56,19 +56,6 @@
 .campaign:nth-child(4) {
   grid-column: span 6;
 }
-
-// .campaign:nth-child(5) {
-//   grid-column: 10 / span 3;
-// }
-// .campaign:nth-child(6) {
-//   grid-column: 4 / span 3;
-// }
-// .campaign:nth-child(7) {
-//   grid-column: span 6;
-// }
-// .campaign:nth-child(8) {
-//   grid-column: span 6;
-// }
 .campaign:nth-child(9),
 .campaign:nth-child(10) {
   grid-column: span 6;

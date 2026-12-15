@@ -62,8 +62,8 @@
   position: absolute;
   top: calc((100vh - var(--h-h) - 450rem) / 2 + 450rem + 24rem);
   @media (width < 770px) {
-    width: unset;
-    font-size: 14rem;
+    width: 320rem;
+    font-size: 20rem;
     padding-inline: var(--p-i);
     // top: calc(50vh + 300rem);
     top: calc((100vh - var(--h-h) - 450rem) / 2 + 450rem + 24rem);
