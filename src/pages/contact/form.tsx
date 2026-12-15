@@ -46,7 +46,7 @@ export default function ContactForm() {
         </fieldset>
         {formType == "book" ? (
           <fieldset className={s.company}>
-            <input type="text" name="company" placeholder="COMAPNY" />
+            <input type="text" name="company" placeholder="COMPANY" />
           </fieldset>
         ) : (
           <fieldset className={s.igun}>

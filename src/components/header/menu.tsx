@@ -10,7 +10,7 @@ export default function Menu(props:any) {
     <div className={s.menu}>
       <nav>
         <Link to="/about" onClick={closeMenu}>
-          ABOUT
+          ABOUT US
         </Link>
         <Link to="/services" onClick={closeMenu}>
           OUR SERVICES
